@@ -1,8 +1,8 @@
 # 📌 Current Status — Mentaury-Kernel
 
-> **Live reconciliation — 2026-10-30 (status-only; supersedes the 2026-10-01 blocks below).** Use this block for current status. Times are Europe/Berlin. Verified read-only against GitHub on 2026-10-30.
+> **Live reconciliation — 2026-11-27 (status-only; supersedes the 2026-10-01 blocks below).** This is a dated GitHub snapshot. Times are Europe/Berlin. Resolve [current `main`](https://github.com/velantrian/Mentaury-Kernel/commits/main/) and the [open pull requests](https://github.com/velantrian/Mentaury-Kernel/pulls) at read time.
 >
-> - **Current `main`:** `485ac073c7ad1ba018d071716b84e2646404ff10` (2026-10-25 23:09 CET) — docs-only research note `docs/consciousness-architecture/09-internal-cause-research-questions.md`, committed **directly to `main` without a PR** (main is unprotected; see Issue #13). No review/approval is implied by that commit.
+> - **`main` observed at reconciliation:** `485ac073c7ad1ba018d071716b84e2646404ff10` (2026-10-25 23:09 CET) — docs-only research note `docs/consciousness-architecture/09-internal-cause-research-questions.md`, committed **directly to `main` without a PR** (main is unprotected; see Issue #13). No review/approval is implied by that commit.
 > - **Merged PRs since the 2026-09-23 checkpoint:**
 >
 > | PR | Title | State | Merged (Europe/Berlin) |
@@ -14,12 +14,12 @@
 > | #20 | consciousness-architecture research notes (non-normative) | MERGED | 2026-10-14 23:05 |
 > | #21 | human-first overview, preserve original research | MERGED | 2026-10-21 20:39 |
 >
-> - **Open PRs (both DRAFT, not merged):** [#22](https://github.com/velantrian/Mentaury-Kernel/pull/22) README.ru heading / repository-map parity (opened 2026-10-22); [#23](https://github.com/velantrian/Mentaury-Kernel/pull/23) Knowledge Perspectives composition crosswalk (opened 2026-10-28 13:43; docs-only research, `NO NEW INVARIANT · NO NEW PORT`, risks mapped to existing SC items).
+> - **Other open PRs as of reconciliation (both Draft):** [#22](https://github.com/velantrian/Mentaury-Kernel/pull/22) README.ru heading / repository-map parity (opened 2026-10-22); [#23](https://github.com/velantrian/Mentaury-Kernel/pull/23) Knowledge Perspectives composition crosswalk (opened 2026-10-28 13:43; docs-only research, `NO NEW INVARIANT · NO NEW PORT`, risks mapped to existing SC items).
 > - **Issues:** [#2](https://github.com/velantrian/Mentaury-Kernel/issues/2) and [#13](https://github.com/velantrian/Mentaury-Kernel/issues/13) remain OPEN.
 > - **Invariants / scenarios:** `docs/COMPOSITION_INVARIANTS.md` still defines the same 12 invariants; `SC-01…SC-16` unchanged. No new invariant, Port, Canon, runtime, or production authority.
-> - **Related (separate repository, cross-reference only):** Velantrim Native Kernel `main@b79695e9` after PR #202 merged 2026-10-29 (`LAB_ONLY / NOT_CANON / NOT_RUNTIME`); its PR #201 remains open.
+> - **Related (separate repository, cross-reference only):** Velantrim Native Kernel was observed at `main@00b709cc` after the documentation cleanup in [PR #203](https://github.com/velantrian/velantrim-native-kernel/pull/203). The comparison probe in [PR #202](https://github.com/velantrian/velantrim-native-kernel/pull/202) remains `LAB_ONLY / NOT_CANON / NOT_RUNTIME`; [PR #201](https://github.com/velantrian/velantrim-native-kernel/pull/201) was open. Use the [Native Kernel current-state source](https://github.com/velantrian/velantrim-native-kernel/blob/main/docs/ai/CURRENT_STATE.md) for its current status.
 > - **Correction:** the 2026-10-01 block below listed PR #19 as OPEN; it was merged on 2026-10-18 together with that text, so the block was already stale at merge.
-> - **Limits:** status reconciliation only; no review/approval, settings change, branch deletion, merge, or new authority.
+> - **Scope:** documentation reconciliation. The earlier blocks preserve the audit trail. Approval, change control, semantics, and runtime are governed by their existing project sources.
 
 ### Historical snapshot 2026-10-01 (superseded)
 
