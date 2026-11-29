@@ -196,38 +196,24 @@ A precise conflict-resolution and artifact-ownership rule is explicitly approved
 
 ### MK-FW-002 — Repository license
 
-**FW_STATE:** `FW_NEEDS_ARCHITECTURE_DECISION`  
+**FW_STATE:** `FW_DONE` (license decision and artifact, upon merge of this change)  
 **Priority:** `P1`  
-**Implementation authorized:** `NO`  
+**Implementation authorized:** `LICENSE / DOCUMENTATION ONLY`  
 **Semantic Canon change authorized:** `NO`  
 **Runtime capability change:** `NO`  
 **Owner domain:** `Governance / repository Owner`  
 **Tracking:** GitHub Issue `#2`  
-**Last verified:** `2026-08-16`
+**Last verified:** `2026-11-29`
 
-#### Question
-Which license, if any, should govern reuse of the public repository?
+#### Decision
+The Owner explicitly selected `Apache-2.0` on 2026-11-29 ([decision record](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252527572)). The standard license is provided in [`LICENSE`](../LICENSE); README files describe its scope.
 
-#### Why it matters
-The repository is public, but the audited tree contains no license file. A license must not be inherited from adjacent Velantrim projects by assumption.
-
-#### Existing evidence
-Issue `#2` explicitly records license as open.
-
-#### Required audit
-Review intended reuse and governance consequences before choosing a license.
-
-#### Preconditions
-Explicit Owner decision.
-
-#### Non-goals
-Do not infer a license from Native Kernel, Soul, Titan, Crystal, or any other repository.
+#### Scope and limitations
+Original code, specifications and published documentation in this repository, to the extent the project holds the relevant rights. Third-party rights and notices remain applicable. External links, private documents, other repositories and the separate `experiments` branch are not relicensed by this decision. No separate Creative Commons license is adopted. Repository-level screening found no explicit conflicting license; this is not a legal clearance or proof of ownership.
 
 #### Exit criteria
-An explicit decision is recorded and, if selected, the exact license artifact is added through a separately scoped docs/governance PR.
+Owner decision recorded and exact license artifact merged through a bounded governance PR. Issue #2 remains open for formal Notion ↔ GitHub authority reconciliation.
 
-#### Possible outcomes
-`FW_DONE`, `FW_DEFERRED`, `FW_NEEDS_ARCHITECTURE_DECISION`.
 
 ---
 

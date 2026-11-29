@@ -161,10 +161,10 @@ If these questions do not establish a distinct composition need, the proposal st
 The following require separate decisions and must not be inferred from this bootstrap:
 
 - permanent Notion ↔ GitHub semantic authority / conflict-resolution model — [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2);
-- repository license — [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2);
+- repository license — Owner selected `Apache-2.0` on 2026-11-29 ([decision](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252527572)); see [`LICENSE`](../LICENSE) for the license artifact and README for scope. Historical snapshots below/above retain their original dated state.
 - repository-admin change control (branch protection / ruleset / required check / branch lifecycle) — [Issue #13](https://github.com/velantrian/Mentaury-Kernel/issues/13) and [`docs/GITHUB_GOVERNANCE_RUNBOOK.md`](GITHUB_GOVERNANCE_RUNBOOK.md);
 - future executable conformance formats beyond the bounded CapabilityPort profile v0 — separate Owner decision;
-- Issue #2 sections 1–2 (permanent documentation authority and license) remain OPEN;
+- Issue #2 section 1 (formal documentation authority reconciliation) remains OPEN; section 2 license choice is resolved, with adoption through the license PR;
 - concrete Port representation / serialization;
 - runtime implementation;
 - implementation language;

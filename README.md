@@ -173,3 +173,9 @@ See [`docs/CURRENT_STATUS.md`](docs/CURRENT_STATUS.md) before proposing changes.
 ### 🏁 North Star
 
 > Mentaury-Kernel does not create intelligence, identity, or truth. It defines conditions under which independently governed systems can exchange meaning without silently losing provenance, uncertainty, semantic distinctions, or authority boundaries.
+
+## License
+
+Original code, specifications, and published documentation in this repository are licensed under the [Apache License 2.0](LICENSE) (`Apache-2.0`), to the extent the project holds the rights to license them. Third-party material retains its applicable rights and notices. This license does not extend to external linked works, private research documents, or other repositories. It does not grant trademark rights beyond the terms of the license, or establish semantic Canon or runtime authority.
+
+Owner decision: [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252527572).
