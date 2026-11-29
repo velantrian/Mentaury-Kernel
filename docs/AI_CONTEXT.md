@@ -119,23 +119,13 @@ runtime                         = NONE
 
 `v0.2.4 ≠ new semantic Canon`
 
-## 🧭 Documentation authority during bootstrap
+## 🧭 Documentation authority
 
-The originating Notion architecture is currently `NOTION-FIRST`, but the permanent Notion↔GitHub authority and conflict-resolution model remains open in [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2).
+The proposed domain-scoped model is specified in [`DOCUMENTATION_AUTHORITY.md`](DOCUMENTATION_AUTHORITY.md) and traced to [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2). Until explicit owner ratification of the exact proposal, merge and verified Notion reconciliation, preserve the transitional NOTION-FIRST boundary.
 
-Until that decision is made:
+Route owner-approved semantic intent to Notion and repository facts / explicitly ratified engineering specifications to GitHub within their recorded scopes. Unapproved research, merged PRs and passing CI do not automatically amend semantic Canon. A divergence requires preserving both versions, recording the conflict and withholding the disputed interpretation until the Owner resolves it.
 
-```text
-REPOSITORY EXISTS
-≠ GITHUB AUTOMATICALLY BECOMES SEMANTIC CANON
-
-NOTION / GITHUB DIVERGENCE
-→ DO NOT SILENTLY CHOOSE
-→ CHECK docs/CURRENT_STATUS.md
-→ RECONCILE EXPLICITLY
-```
-
-Treat `docs/CURRENT_STATUS.md` as the repository-side status surface for this temporary boundary. Do not invent a permanent authority model.
+Consult the policy's activation evidence and [`CURRENT_STATUS.md`](CURRENT_STATUS.md); do not infer ratification from repository state.
 
 ## 🕳️ Loss / disposition distinction
 

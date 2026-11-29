@@ -30,11 +30,11 @@ Mentaury-Kernel определяет **правила композиции**, а
 
 `v0.2.4 ≠ новый semantic Canon`
 
-### 🧭 Authority документации на этапе bootstrap
+### 🧭 Полномочия документации
 
-Постоянная модель authority между Notion и GitHub всё ещё **OPEN** в [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2). Само создание репозитория и merge документации **не делают GitHub semantic Canon автоматически**.
+В [модели полномочий документации](docs/DOCUMENTATION_AUTHORITY.md) предложено разделение по доменам согласно зафиксированному направлению владельца ([Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2)). Модель вступает в силу только после явного утверждения владельцем точной редакции, merge и проверки сверки с Notion. До этого действует переходное правило NOTION-FIRST.
 
-Если GitHub и исходная Notion-архитектура расходятся, нельзя молча выбрать одну поверхность: нужно остановиться и выполнить явную reconciliation по [`docs/CURRENT_STATUS.md`](docs/CURRENT_STATUS.md).
+Notion хранит утверждённые владельцем смысловой замысел и концептуальную архитектуру; GitHub — факты о репозитории и явно утверждённые версионированные инженерные спецификации в их границах. Ни merge, ни успешный CI не превращают новое смысловое правило в Canon. При расхождении нужно сохранить обе версии, зафиксировать конфликт и не применять спорную интерпретацию до явного решения владельца.
 
 ## 🧭 Основная граница
 
@@ -134,6 +134,7 @@ README.ru.md
 docs/
 ├── AI_CONTEXT.md
 ├── CURRENT_STATUS.md
+├── DOCUMENTATION_AUTHORITY.md
 ├── AUDIT_AND_FUTURE_WORK.md
 ├── GITHUB_GOVERNANCE_RUNBOOK.md
 ├── FOUNDER_ORIGIN_AND_LINEAGE.md

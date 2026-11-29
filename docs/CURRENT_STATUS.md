@@ -89,23 +89,11 @@ executable conformance suite    BOUNDED CAPABILITYPORT PROFILE V0 · IMPLEMENTED
 
 Repository creation, bootstrap merge, or this post-merge status reconciliation do not change any of these values.
 
-## 🧭 Transitional documentation-authority boundary
+## 🧭 Documentation-authority boundary
 
-The originating Notion architecture is currently marked `NOTION-FIRST`, while the permanent Notion↔GitHub semantic authority and conflict-resolution model remains **OPEN** in [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2).
+Owner discussion on 2026-11-29 recorded a domain-scoped direction ([decision discussion](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252486231)). The exact proposal and artifact mapping are in [`DOCUMENTATION_AUTHORITY.md`](DOCUMENTATION_AUTHORITY.md).
 
-During this bootstrap stage:
-
-```text
-REPOSITORY EXISTS
-≠ GITHUB AUTOMATICALLY BECOMES SEMANTIC CANON
-
-GITHUB / NOTION DIVERGENCE
-→ STOP SILENT PROMOTION
-→ RECONCILE EXPLICITLY
-→ DO NOT GUESS WHICH CHANGE IS AUTHORITATIVE
-```
-
-GitHub is a reviewed specification-bootstrap surface. This temporary rule prevents accidental authority transfer between documentation surfaces; it **does not decide** the permanent authority model tracked in Issue #2.
+The formal policy is not active merely because this document exists or is merged. Until explicit Owner ratification of the exact proposal, merge and verified Notion reconciliation, the transitional NOTION-FIRST boundary remains. Preserve both sides of any divergence and do not silently resolve it. Issue #2 section 1 remains open until the policy's closure criteria are satisfied.
 
 ## 📐 Evaluation class
 
@@ -160,11 +148,11 @@ If these questions do not establish a distinct composition need, the proposal st
 
 The following require separate decisions and must not be inferred from this bootstrap:
 
-- permanent Notion ↔ GitHub semantic authority / conflict-resolution model — [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2);
+- Notion ↔ GitHub authority reconciliation — [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2) and [`DOCUMENTATION_AUTHORITY.md`](DOCUMENTATION_AUTHORITY.md); pending ratification and verified cross-surface reconciliation;
 - repository license — Owner selected `Apache-2.0` on 2026-11-29 ([decision](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252527572)); see [`LICENSE`](../LICENSE) for the license artifact and README for scope. Historical snapshots below/above retain their original dated state.
 - repository-admin change control (branch protection / ruleset / required check / branch lifecycle) — [Issue #13](https://github.com/velantrian/Mentaury-Kernel/issues/13) and [`docs/GITHUB_GOVERNANCE_RUNBOOK.md`](GITHUB_GOVERNANCE_RUNBOOK.md);
 - future executable conformance formats beyond the bounded CapabilityPort profile v0 — separate Owner decision;
-- Issue #2 section 1 (formal documentation authority reconciliation) remains OPEN; section 2 license choice is resolved, with adoption through the license PR;
+- Issue #2 section 1 remains open pending policy closure criteria; section 2 Apache-2.0 was implemented by PR #25 (squash `e39082f9cff5bf844ee6b0c8a4bcae79b696127b`); section 3 retains its existing bounded profile, with broader conformance deferred;
 - concrete Port representation / serialization;
 - runtime implementation;
 - implementation language;

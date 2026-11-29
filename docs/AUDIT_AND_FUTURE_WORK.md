@@ -137,18 +137,7 @@ Historical bootstrap evidence remains preserved by `docs/CURRENT_STATUS.md`; thi
 
 ### Current documentation-authority boundary
 
-The permanent Notion↔GitHub authority model is unresolved in Issue `#2`.
-
-```text
-REPOSITORY EXISTS
-!= GITHUB AUTOMATICALLY BECOMES SEMANTIC CANON
-
-GITHUB / NOTION DIVERGENCE
--> DO NOT SILENTLY CHOOSE
--> RECONCILE EXPLICITLY
-```
-
-GitHub is authoritative for GitHub facts such as repository contents, commits, Issues, PRs, and repository configuration. It does not automatically acquire semantic ownership over the originating Notion architecture merely by existing.
+The domain-scoped policy proposed in [`DOCUMENTATION_AUTHORITY.md`](DOCUMENTATION_AUTHORITY.md) follows the recorded 2026-11-29 owner direction. The 2026-09-23 checkpoint above is historical. The transitional NOTION-FIRST boundary remains until the policy is explicitly ratified, merged and reconciled with Notion. GitHub remains the source for GitHub facts; neither a repository change nor a merge automatically transfers semantic authority. Record divergences and preserve both versions.
 
 ---
 
@@ -158,39 +147,24 @@ GitHub is authoritative for GitHub facts such as repository contents, commits, I
 
 **FW_STATE:** `FW_NEEDS_ARCHITECTURE_DECISION`  
 **Priority:** `P1`  
-**Implementation authorized:** `NO`  
+**Implementation authorized:** `DOCUMENTATION GOVERNANCE PROPOSAL ONLY`  
 **Semantic Canon change authorized:** `NO`  
 **Runtime capability change:** `NO`  
 **Owner domain:** `Governance / repository Owner`  
-**Tracking:** GitHub Issue `#2`  
-**Last verified:** `2026-08-16`
+**Tracking:** [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2)  
+**Last verified:** `2026-11-29`
 
-#### Question
-What permanent authority and conflict-resolution model should govern the originating Notion architecture and the GitHub specification package?
+#### Decision direction and proposal
 
-#### Why it matters
-Without an explicit model, a future contributor may silently promote GitHub to semantic Canon or silently overwrite reviewed repository material from Notion.
+The [recorded owner discussion](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252486231) establishes the domain-scoped direction, not formal ratification. [`DOCUMENTATION_AUTHORITY.md`](DOCUMENTATION_AUTHORITY.md) specifies the proposed ownership mapping, conflict procedure, activation requirements and closure evidence. The proposal does not ratify existing drafts or transfer upstream semantic ownership.
 
-#### Existing evidence
-`docs/AI_CONTEXT.md`, `docs/CURRENT_STATUS.md`, Notion Mentaury-Kernel status, and Issue `#2` all preserve the temporary non-automatic-authority boundary.
+#### Remaining work / exit criteria
 
-#### Required audit
-Re-read both current surfaces and identify which artifact classes need ownership: semantic law, current repository status, research notes, historical provenance, implementation profiles.
-
-#### Preconditions
-Explicit Owner/governance decision.
+Explicit owner ratification of the exact policy revision; exact-head review and successful CI; merge of the governance proposal; verified Notion reconciliation with a pinned repository reference; recorded closure evidence and update of this ledger and Issue #2. Until then, do not report `FW_DONE`.
 
 #### Non-goals
-No runtime, Port, cognition, identity, truth, or action authority change.
 
-#### Authority boundaries
-A documentation-authority decision must not become authority over Native Kernel or Mentaury Soul semantics.
-
-#### Exit criteria
-A precise conflict-resolution and artifact-ownership rule is explicitly approved and reconciled on both surfaces.
-
-#### Possible outcomes
-`FW_DONE`, `FW_NEEDS_ARCHITECTURE_DECISION`, `FW_DEFERRED`.
+No changes to architecture baseline, composition invariants, semantic pins, Port, runtime, cognition, identity, truth, action or production authority. Broader executable conformance remains deferred.
 
 ---
 
@@ -548,9 +522,9 @@ This entry exists to prevent future AI systems from mistaking a visible future d
 
 ### RISK-01 — Documentation-surface drift
 
-Notion and GitHub can drift while the permanent authority model is unresolved.
+Notion and GitHub can drift even after a permanent authority model is adopted; before activation, the transitional boundary still applies.
 
-**Mitigation:** explicit reconciliation; never silently choose.
+**Mitigation:** explicit reconciliation and evidence-bound conflict resolution per the proposed documentation policy; never silently choose.
 
 ### RISK-02 — Ledger-state / Canon-status collision
 

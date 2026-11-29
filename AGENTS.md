@@ -12,7 +12,7 @@ NAVIGATION != AUTHORITY
 
 ## Authority and status
 
-The current repository status is `SPECIFICATION_BOOTSTRAP_ONLY`; its bounded CapabilityPort profile is a draft structural conformance surface. The repository has no cognition, truth, identity, action, runtime, or production authority. GitHub/Notion semantic authority is transitional and still requires explicit reconciliation when those sources diverge; see [`docs/CURRENT_STATUS.md`](docs/CURRENT_STATUS.md) and [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2).
+The current repository status is `SPECIFICATION_BOOTSTRAP_ONLY`; its bounded CapabilityPort profile is a draft structural conformance surface. The repository has no cognition, truth, identity, action, runtime, or production authority. For documentation authority, follow [`docs/DOCUMENTATION_AUTHORITY.md`](docs/DOCUMENTATION_AUTHORITY.md) and its activation requirements; the transitional NOTION-FIRST rule remains until ratification, merge and verified Notion reconciliation. Never silently resolve a divergence; see [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2).
 
 A research finding, integration diagram, nearby project's decision, or model proposal does not automatically become a Mentaury-Kernel invariant. Apply the existing inclusion discipline in [`README.md`](README.md), and do not imply runtime or authority changes from documentation or conformance results.
 
