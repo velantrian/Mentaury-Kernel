@@ -33,7 +33,7 @@ Mentaury-Kernel defines **composition rules**, not a third cognition system. Its
 
 ### 🧭 Documentation authority
 
-The domain-scoped model in [Documentation Authority](docs/DOCUMENTATION_AUTHORITY.md) is proposed under [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2) following the recorded owner direction. It takes effect only after explicit owner ratification of the exact proposal, merge, and verification of reconciliation with Notion. Until then the transitional NOTION-FIRST boundary remains in force.
+The domain-scoped model [MK-DOC-AUTH-01 v0.1](docs/DOCUMENTATION_AUTHORITY.md) is active: [explicit Owner ratification](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252819348), PR #26 merged, and [Notion reconciliation verified](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252886881). It supersedes the transitional NOTION-FIRST rule for documentation governance only.
 
 Notion holds owner-approved semantic intent and conceptual architecture; GitHub holds repository facts and explicitly ratified, versioned engineering specifications within their scope. Neither a merge nor a passing CI run makes a new semantic rule Canon. If sources diverge, preserve both, record the conflict, and withhold the disputed interpretation pending explicit owner resolution.
 
