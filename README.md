@@ -31,11 +31,11 @@ Mentaury-Kernel defines **composition rules**, not a third cognition system. Its
 
 `v0.2.4 ≠ new semantic Canon`
 
-### 🧭 Documentation authority during bootstrap
+### 🧭 Documentation authority
 
-The permanent Notion↔GitHub authority model is still **OPEN** in [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2). Repository creation and merge of documentation do **not** automatically make GitHub the semantic Canon.
+The domain-scoped model in [Documentation Authority](docs/DOCUMENTATION_AUTHORITY.md) is proposed under [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2) following the recorded owner direction. It takes effect only after explicit owner ratification of the exact proposal, merge, and verification of reconciliation with Notion. Until then the transitional NOTION-FIRST boundary remains in force.
 
-If GitHub and the originating Notion architecture diverge, do not silently choose one surface: stop and reconcile explicitly using [`docs/CURRENT_STATUS.md`](docs/CURRENT_STATUS.md).
+Notion holds owner-approved semantic intent and conceptual architecture; GitHub holds repository facts and explicitly ratified, versioned engineering specifications within their scope. Neither a merge nor a passing CI run makes a new semantic rule Canon. If sources diverge, preserve both, record the conflict, and withhold the disputed interpretation pending explicit owner resolution.
 
 ## 🧭 Core boundary
 
@@ -135,6 +135,7 @@ README.ru.md
 docs/
 ├── AI_CONTEXT.md
 ├── CURRENT_STATUS.md
+├── DOCUMENTATION_AUTHORITY.md
 ├── AUDIT_AND_FUTURE_WORK.md
 ├── GITHUB_GOVERNANCE_RUNBOOK.md
 ├── FOUNDER_ORIGIN_AND_LINEAGE.md
