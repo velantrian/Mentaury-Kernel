@@ -1,9 +1,15 @@
 # Mentaury-Kernel — Domain-scoped documentation authority
 
 **Policy revision:** MK-DOC-AUTH-01 v0.1  
-**Disposition:** governance proposal; not active until the activation evidence below is recorded.  
+**Disposition:** ACTIVE — ratified and reconciled on 2026-11-29. See the activation record below. The [exact ratified policy revision](https://github.com/velantrian/Mentaury-Kernel/blob/db1eb3ad67755e4f93f3302e4a01e6eac9947ac7/docs/DOCUMENTATION_AUTHORITY.md) remains immutable; this status annotation does not alter its approved rules.  
 **Source:** [Issue #2 — recorded owner direction, 2026-11-29](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252486231).  
 **Scope:** Mentaury-Kernel documentation governance only. This is not a new composition invariant, semantic baseline, runtime contract or grant of authority over another project.
+
+## Activation record — 2026-11-29
+
+- Exact approved PR #26 HEAD: `4643689771d0e8fdad6e1fb23da89c129a65c00c`; merged revision: `db1eb3ad67755e4f93f3302e4a01e6eac9947ac7`; approved policy blob: `4266c5049be2ad9cd76a973a2620e9aae5423726`.
+- [Owner's explicit ratification](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252819348); [exact-head CI](https://github.com/velantrian/Mentaury-Kernel/actions/runs/46240223430) and [post-merge CI](https://github.com/velantrian/Mentaury-Kernel/actions/runs/46240326796) succeeded. Bounded documentation diff review completed; independent review is not claimed.
+- [Originating Notion page](https://app.notion.com/p/3b9ac84d054781b7a9a7e1a641bbcc55); [verified reconciliation and outstanding artifact mappings](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252886881). Section 3 activation prerequisites are fulfilled; the former transitional arrangement is superseded. Individual artifact approval remains scoped to its own evidence. The live issue records closure.
 
 ## 1. Ownership by artifact class
 

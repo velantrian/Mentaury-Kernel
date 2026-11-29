@@ -91,9 +91,9 @@ Repository creation, bootstrap merge, or this post-merge status reconciliation d
 
 ## 🧭 Documentation-authority boundary
 
-Owner discussion on 2026-11-29 recorded a domain-scoped direction ([decision discussion](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252486231)). The exact proposal and artifact mapping are in [`DOCUMENTATION_AUTHORITY.md`](DOCUMENTATION_AUTHORITY.md).
+MK-DOC-AUTH-01 v0.1 is active. The Owner explicitly ratified the exact policy revision on 2026-11-29 ([approval](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252819348)); PR #26 merged as `db1eb3ad67755e4f93f3302e4a01e6eac9947ac7`. [Notion](https://app.notion.com/p/3b9ac84d054781b7a9a7e1a641bbcc55) records the same artifact-class model and conflict rule, with pinned GitHub references and explicit outstanding individual mappings ([readback evidence](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252886881)).
 
-The formal policy is not active merely because this document exists or is merged. Until explicit Owner ratification of the exact proposal, merge and verified Notion reconciliation, the transitional NOTION-FIRST boundary remains. Preserve both sides of any divergence and do not silently resolve it. Issue #2 section 1 remains open until the policy's closure criteria are satisfied.
+The activation conditions in [`DOCUMENTATION_AUTHORITY.md`](DOCUMENTATION_AUTHORITY.md) are met. Preserve both sides of any divergence and withhold disputed interpretations until explicit Owner resolution. No blanket ratification of individual shared artifacts, semantic Canon change, or runtime authorization follows. Section 1 is resolved in substance; final issue closure is recorded in the live tracker.
 
 ## 📐 Evaluation class
 
@@ -148,11 +148,11 @@ If these questions do not establish a distinct composition need, the proposal st
 
 The following require separate decisions and must not be inferred from this bootstrap:
 
-- Notion ↔ GitHub authority reconciliation — [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2) and [`DOCUMENTATION_AUTHORITY.md`](DOCUMENTATION_AUTHORITY.md); pending ratification and verified cross-surface reconciliation;
+- individual shared-artifact mapping/approval gaps recorded in [the reconciliation evidence](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252886881); the documentation governance model itself is active;
 - repository license — Owner selected `Apache-2.0` on 2026-11-29 ([decision](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252527572)); see [`LICENSE`](../LICENSE) for the license artifact and README for scope. Historical snapshots below/above retain their original dated state.
 - repository-admin change control (branch protection / ruleset / required check / branch lifecycle) — [Issue #13](https://github.com/velantrian/Mentaury-Kernel/issues/13) and [`docs/GITHUB_GOVERNANCE_RUNBOOK.md`](GITHUB_GOVERNANCE_RUNBOOK.md);
 - future executable conformance formats beyond the bounded CapabilityPort profile v0 — separate Owner decision;
-- Issue #2 section 1 remains open pending policy closure criteria; section 2 Apache-2.0 was implemented by PR #25 (squash `e39082f9cff5bf844ee6b0c8a4bcae79b696127b`); section 3 retains its existing bounded profile, with broader conformance deferred;
+- Issue #2 sections 1 and 2 resolved; section 3 retains its existing bounded profile, with broader conformance deferred; consult the live issue for closure state;
 - concrete Port representation / serialization;
 - runtime implementation;
 - implementation language;

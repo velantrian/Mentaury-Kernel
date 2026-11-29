@@ -137,7 +137,7 @@ Historical bootstrap evidence remains preserved by `docs/CURRENT_STATUS.md`; thi
 
 ### Current documentation-authority boundary
 
-The domain-scoped policy proposed in [`DOCUMENTATION_AUTHORITY.md`](DOCUMENTATION_AUTHORITY.md) follows the recorded 2026-11-29 owner direction. The 2026-09-23 checkpoint above is historical. The transitional NOTION-FIRST boundary remains until the policy is explicitly ratified, merged and reconciled with Notion. GitHub remains the source for GitHub facts; neither a repository change nor a merge automatically transfers semantic authority. Record divergences and preserve both versions.
+The domain-scoped policy MK-DOC-AUTH-01 v0.1 in [`DOCUMENTATION_AUTHORITY.md`](DOCUMENTATION_AUTHORITY.md) is active following [explicit Owner ratification](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252819348), PR #26 merge, and [verified Notion reconciliation](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252886881). The 2026-09-23 checkpoint above is historical. The transitional NOTION-FIRST boundary is superseded. GitHub remains the source for GitHub facts; neither a repository change nor a merge automatically transfers semantic authority. Record divergences and preserve both versions.
 
 ---
 
@@ -145,22 +145,18 @@ The domain-scoped policy proposed in [`DOCUMENTATION_AUTHORITY.md`](DOCUMENTATIO
 
 ### MK-FW-001 — Permanent Notion ↔ GitHub semantic-authority model
 
-**FW_STATE:** `FW_NEEDS_ARCHITECTURE_DECISION`  
+**FW_STATE:** `FW_DONE`  
 **Priority:** `P1`  
-**Implementation authorized:** `DOCUMENTATION GOVERNANCE PROPOSAL ONLY`  
+**Implementation authorized:** `DOCUMENTATION GOVERNANCE ONLY · COMPLETED`  
 **Semantic Canon change authorized:** `NO`  
 **Runtime capability change:** `NO`  
 **Owner domain:** `Governance / repository Owner`  
 **Tracking:** [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2)  
 **Last verified:** `2026-11-29`
 
-#### Decision direction and proposal
+#### Decision and completion evidence
 
-The [recorded owner discussion](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252486231) establishes the domain-scoped direction, not formal ratification. [`DOCUMENTATION_AUTHORITY.md`](DOCUMENTATION_AUTHORITY.md) specifies the proposed ownership mapping, conflict procedure, activation requirements and closure evidence. The proposal does not ratify existing drafts or transfer upstream semantic ownership.
-
-#### Remaining work / exit criteria
-
-Explicit owner ratification of the exact policy revision; exact-head review and successful CI; merge of the governance proposal; verified Notion reconciliation with a pinned repository reference; recorded closure evidence and update of this ledger and Issue #2. Until then, do not report `FW_DONE`.
+[MK-DOC-AUTH-01 v0.1](https://github.com/velantrian/Mentaury-Kernel/blob/db1eb3ad67755e4f93f3302e4a01e6eac9947ac7/docs/DOCUMENTATION_AUTHORITY.md) was explicitly ratified by the Owner ([record](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252819348)), reviewed at exact PR #26 HEAD `4643689771d0e8fdad6e1fb23da89c129a65c00c`, and merged at `db1eb3ad67755e4f93f3302e4a01e6eac9947ac7`. Exact-head and post-merge CI succeeded. The [originating Notion architecture](https://app.notion.com/p/3b9ac84d054781b7a9a7e1a641bbcc55) was reconciled and read back ([evidence](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252886881)). The governance policy's activation criteria are met. Individual artifact-specific approval, status or equivalence gaps are listed in the reconciliation record and remain unresolved where applicable; no blanket ratification. The live Issue #2 records final administrative closure.
 
 #### Non-goals
 
@@ -186,7 +182,7 @@ The Owner explicitly selected `Apache-2.0` on 2026-11-29 ([decision record](http
 Original code, specifications and published documentation in this repository, to the extent the project holds the relevant rights. Third-party rights and notices remain applicable. External links, private documents, other repositories and the separate `experiments` branch are not relicensed by this decision. No separate Creative Commons license is adopted. Repository-level screening found no explicit conflicting license; this is not a legal clearance or proof of ownership.
 
 #### Exit criteria
-Owner decision recorded and exact license artifact merged through a bounded governance PR. Issue #2 remains open for formal Notion ↔ GitHub authority reconciliation.
+Owner decision recorded and exact license artifact merged through PR #25; Notion license scope reconciled. See live Issue #2 for closure state.
 
 
 ---
@@ -522,9 +518,9 @@ This entry exists to prevent future AI systems from mistaking a visible future d
 
 ### RISK-01 — Documentation-surface drift
 
-Notion and GitHub can drift even after a permanent authority model is adopted; before activation, the transitional boundary still applies.
+Notion and GitHub can drift even with the active domain-scoped authority model.
 
-**Mitigation:** explicit reconciliation and evidence-bound conflict resolution per the proposed documentation policy; never silently choose.
+**Mitigation:** explicit reconciliation and evidence-bound conflict resolution per the active documentation policy; never silently choose.
 
 ### RISK-02 — Ledger-state / Canon-status collision
 

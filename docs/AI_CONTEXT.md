@@ -121,7 +121,7 @@ runtime                         = NONE
 
 ## 🧭 Documentation authority
 
-The proposed domain-scoped model is specified in [`DOCUMENTATION_AUTHORITY.md`](DOCUMENTATION_AUTHORITY.md) and traced to [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2). Until explicit owner ratification of the exact proposal, merge and verified Notion reconciliation, preserve the transitional NOTION-FIRST boundary.
+The active domain-scoped model MK-DOC-AUTH-01 v0.1 is specified in [`DOCUMENTATION_AUTHORITY.md`](DOCUMENTATION_AUTHORITY.md), with [Owner ratification](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252819348) and [verified Notion reconciliation](https://github.com/velantrian/Mentaury-Kernel/issues/2#issuecomment-7252886881). The transitional NOTION-FIRST rule is superseded for documentation governance only.
 
 Route owner-approved semantic intent to Notion and repository facts / explicitly ratified engineering specifications to GitHub within their recorded scopes. Unapproved research, merged PRs and passing CI do not automatically amend semantic Canon. A divergence requires preserving both versions, recording the conflict and withholding the disputed interpretation until the Owner resolves it.
 
