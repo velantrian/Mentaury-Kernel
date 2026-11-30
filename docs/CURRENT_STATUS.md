@@ -1,5 +1,17 @@
 # 📌 Current Status — Mentaury-Kernel
 
+> **Live repository-governance reconciliation — 2026-11-30 (status-only; supersedes only governance claims in the 2026-11-27 overlay).** This checkpoint records repository administration only; historical snapshots remain unchanged.
+>
+> - `main` observed at `fdeeac139a12abb4d70e06d1046f625512d46936`; no source commit was added during this governance work.
+> - `main` branch protection is active: PR required; `Python stdlib conformance` required; administrator enforcement enabled; force-push and branch deletion blocked; required independent approvals = 0.
+> - Merge policy: squash only; merge commits and rebase disabled; automatic head-branch deletion enabled. Repository rulesets remain empty; branch protection is the active enforcement mechanism.
+> - Branch cleanup: 18 branches before, 16 allowlisted refs removed after exact-HEAD rechecks; only `main` and `experiments` remain. `experiments` is unchanged at `3238d30f60a82202bd86ea917609c9c524811c76`.
+> - Current-main CI [run 46375300650](https://github.com/velantrian/Mentaury-Kernel/actions/runs/46375300650) succeeded at this `main` SHA. The workflow has an unfiltered `pull_request` trigger, including documentation-only PRs.
+> - The Claude historical audit is preserved in [Issue #13 comment 7252451514](https://github.com/velantrian/Mentaury-Kernel/issues/13#issuecomment-7252451514); its text was verified against Git blob `09fa0d71208613b2a7670b0cc7f2448d82f84537`.
+> - Issue #13 remains OPEN pending this limited documentation checkpoint/ledger PR, its required CI, and final reconciliation. No Canon, architecture, runtime, license, workflow, or experiment change is included.
+
+---
+
 > **Live reconciliation — 2026-11-27 (status-only; supersedes the 2026-10-01 blocks below).** This is a dated GitHub snapshot. Times are Europe/Berlin. Resolve [current `main`](https://github.com/velantrian/Mentaury-Kernel/commits/main/) and the [open pull requests](https://github.com/velantrian/Mentaury-Kernel/pulls) at read time.
 >
 > - **`main` observed at reconciliation:** `485ac073c7ad1ba018d071716b84e2646404ff10` (2026-10-25 23:09 CET) — docs-only research note `docs/consciousness-architecture/09-internal-cause-research-questions.md`, committed **directly to `main` without a PR** (main is unprotected; see Issue #13). No review/approval is implied by that commit.

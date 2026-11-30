@@ -320,34 +320,34 @@ A decision records `NO_TOOLING`, `MORE_RESEARCH`, or a separately authorized bou
 
 ### MK-FW-006 — Repository change-control hardening
 
-**FW_STATE:** `FW_BLOCKED`  
+**FW_STATE:** `FW_DONE`  
 **Priority:** `P1`  
-**Implementation authorized:** `NO`  
+**Implementation authorized:** `YES — bounded GitHub repository-administration only`  
 **Semantic Canon change authorized:** `NO`  
 **Runtime capability change:** `NO`  
 **Owner domain:** `Repository Governance`  
-**Last verified:** `2026-09-23`
+**Last verified:** `2026-11-30`
 
 #### Question
 Does this specification repository need branch protection, required review/check policies, or another bounded change-control mechanism at its current stage?
 
 #### Why it matters
-At audit time `main` remains unprotected and no ruleset enforces the repository's PR discipline. PR #14 removed the workflow path-filter trap: the same bounded check now runs on every pull request and every push to `main`, so the repository is ready for a required status-check rule. Direct changes to `main` can still bypass PR review until the admin setting is applied.
+The 2026-09-23 audit found `main` unprotected. On 2026-11-30, the bounded repository policy was applied and read back: active branch protection requires PRs and the existing conformance check, enforces administrators, and blocks force-push and deletion. No independent-review requirement was added.
 
 #### Existing evidence
-Fresh branch audit reports `protected=false`; repository rulesets are empty; one CapabilityPort Actions workflow exists. PR #14 makes it unconditional for pull requests and `main` pushes. Exact-head and post-merge runs both succeeded. The remaining mutation requires GitHub repository-administration access not exposed by the connected tool surface.
+Live verification at `main@fdeeac139a12abb4d70e06d1046f625512d46936` confirms active protection, required check `Python stdlib conformance`, administrator enforcement, blocked force-push/deletion, squash-only, and automatic head-branch deletion. The unfiltered workflow runs for every PR, including docs-only changes; current-main run [46375300650](https://github.com/velantrian/Mentaury-Kernel/actions/runs/46375300650) succeeded. Sixteen allowlisted branches were deleted after exact-HEAD and provenance checks; only `main` and `experiments` remain, with `experiments@3238d30f60a82202bd86ea917609c9c524811c76` unchanged. The Claude historical report was verified against blob `09fa0d71208613b2a7670b0cc7f2448d82f84537` and preserved in [Issue #13 comment 7252451514](https://github.com/velantrian/Mentaury-Kernel/issues/13#issuecomment-7252451514).
 
-#### Required audit
-Apply the bounded repository policy documented in `docs/GITHUB_GOVERNANCE_RUNBOOK.md`: PR-required changes to `main`, required always-run conformance check, no force-push/delete of `main`, squash-only merge for evidence consistency, and automatic deletion of merged head branches where supported.
+#### Applied policy and verification
+The bounded repository policy in `docs/GITHUB_GOVERNANCE_RUNBOOK.md` is applied and verified as of 2026-11-30: PR-required changes to `main`; required always-run conformance check; no force-push or deletion of `main`; squash-only merge; and automatic deletion of merged head branches. Branch protection is active; repository rulesets remain empty. Branch inventory is reconciled to `main` plus the deliberately retained `experiments` branch.
 
 #### Preconditions
-Explicit repository-governance decision.
+Owner approval for this bounded repository-administration scope was received on 2026-11-30. This does not authorize semantic Canon, runtime, or source-content changes.
 
 #### Non-goals
-Do not invent CI merely to satisfy a checklist. Do not require independent review unless such a policy is explicitly adopted.
+Do not invent CI merely to satisfy a checklist. Do not require independent review unless such a policy is explicitly adopted. No source, Canon, runtime, architecture, license, workflow, or `experiments` changes are included in this completion.
 
 #### Exit criteria
-GitHub Settings match the bounded runbook and live verification confirms protection/ruleset enforcement plus branch lifecycle behavior.
+GitHub Settings and live readback confirm the bounded branch-protection and lifecycle policy; all 16 allowlisted branches are removed only after merge-provenance and archive checks; current-main conformance CI succeeds. These criteria were verified on 2026-11-30. Issue #13 remains OPEN until this documentation checkpoint is approved, merged, and its required post-merge CI is verified, followed by final reconciliation.
 
 #### Possible outcomes
 `FW_DONE`, `FW_INVESTIGATE`, `FW_DEFERRED`, `FW_NEEDS_ARCHITECTURE_DECISION`.
