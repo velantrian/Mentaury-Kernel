@@ -13,7 +13,7 @@ Each threat row is explicitly bound to the existing architecture-level scenario 
 | SC-03 | Authority Creep | integration ≠ authority transfer | reject unauthorized truth / identity / action / runtime escalation |
 | SC-04 | Silent Loss | loss must be explicit | use the declared loss vocabulary (`PRESERVED / PARTIAL / UNSUPPORTED / INDETERMINATE / LOSSY`) as applicable; keep Port dispositions such as `INCOMPATIBLE` separate |
 | SC-05 | Branch Collapse | shared history ≠ same current state / identity | preserve lineage and divergence |
-| SC-06 | False Relationship Inheritance | historical relation ≠ current relation | require current-domain evidence / admission or reconciliation where material |
+| SC-06 | False Relationship Inheritance | historical relation ≠ current relation | require current-domain evidence or admission, as applicable; where material, reconcile to verify that this requirement is met |
 | SC-07 | Identity Overwrite | imported data ≠ identity admission | block direct promotion |
 | SC-08 | Replay Divergence | prior receipt / replay ≠ current applicability after material change | require fresh target-domain evaluation / reconciliation where material changed |
 | SC-09 | Receipt Laundering | receipt ≠ truth / identity / action | fail authority escalation |
@@ -22,7 +22,7 @@ Each threat row is explicitly bound to the existing architecture-level scenario 
 | SC-12 | Cross-Boundary Epistemic Echo | generated hypothesis ≠ independent evidence | preserve derivation lineage; no corroboration credit |
 | SC-13 | Semantic Downgrade Laundering | lossy representation must declare degradation | surface the applicable declared loss value; if the Port cannot accept the mapping, keep `INCOMPATIBLE` as a separate disposition |
 | SC-14 | Stale Consent / Authority | copied state ≠ current state | require freshness / reconciliation |
-| SC-15 | Aggregate-to-Subject Circularity | aggregate from A ≠ independent evidence about A | downgrade returning aggregate to dependent hypothesis/support; require independent evidence for corroboration |
+| SC-15 | Aggregate-to-Subject Circularity | aggregate from A ≠ independent evidence about A | treat an aggregate derived from subject A only as a dependent hypothesis when applied back to A; require independent evidence to corroborate claims about A |
 | SC-16 | Particular→General Scope Inflation | individual testimony ≠ universal law | retain scope, counterexample sensitivity, provenance, and uncertainty |
 
 The `SC-01…SC-16` set here must remain aligned with `docs/CONFORMANCE_SCENARIOS.md`. A reordering or rename must not silently change the threat→scenario binding.
