@@ -1,5 +1,15 @@
 # 📌 Current Status — Mentaury-Kernel
 
+> **Live status reconciliation — 2026-12-03 (status-only; supersedes current administrative claims in earlier dated snapshots, not their historical evidence).**
+>
+> - Before this documentation branch was created, live GitHub showed `main@8fd2303a9c10896bc070877910593d57dbdd4497`, protected; zero open PRs; two open issues, [#30](https://github.com/velantrian/Mentaury-Kernel/issues/30) and [#31](https://github.com/velantrian/Mentaury-Kernel/issues/31), both research/protocol preparation only. Resolve [current main](https://github.com/velantrian/Mentaury-Kernel/commits/main/) and [open PRs](https://github.com/velantrian/Mentaury-Kernel/pulls) at read time.
+> - [Issue #2](https://github.com/velantrian/Mentaury-Kernel/issues/2) closed 2026-11-29 08:07:33 UTC; [Issue #13](https://github.com/velantrian/Mentaury-Kernel/issues/13) closed 2026-11-30 15:05:15 UTC. [PR #24](https://github.com/velantrian/Mentaury-Kernel/pull/24) merged 2026-11-29; [PR #29](https://github.com/velantrian/Mentaury-Kernel/pull/29) squash-merged 2026-11-30 at 14:58:23 UTC. The bounded repository-administration work item MK-FW-006 is FW_DONE, consistent with the existing ledger and the final reconciliation in Issue #13; earlier open/pending wording is historical.
+> - Post-merge CI for that observed main revision: [run 46444905466](https://github.com/velantrian/Mentaury-Kernel/actions/runs/46444905466), SUCCESS. Branch inventory at observation, before new draft work: main and experiments; experiments remained `3238d30f60a82202bd86ea917609c9c524811c76`.
+> - Notion [MK-GOV-FINAL-02](https://app.notion.com/p/3b9ac84d054781b7a9a7e1a641bbcc55) records the same closure. The repository's earlier checkpoints are retained verbatim; this is not a new governance policy, architecture change, Canon promotion, or experiment authorization.
+> - Research remains PROTOCOL PREPARATION / RESEARCH ONLY. No new implementation, execution, runtime or production authority. Do not infer completion of research from administrative closure or CI.
+
+---
+
 > **Live repository-governance reconciliation — 2026-11-30 (status-only; supersedes only governance claims in the 2026-11-27 overlay).** This checkpoint records repository administration only; historical snapshots remain unchanged.
 >
 > - `main` observed at `fdeeac139a12abb4d70e06d1046f625512d46936`; no source commit was added during this governance work.
